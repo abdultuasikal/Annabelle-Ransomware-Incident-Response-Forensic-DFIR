@@ -1,4 +1,4 @@
-# Annabelle-Ransomware-DFIR-Investigation
+# Annabelle-Ransomware-Digital-Forensic-Incident-Response-DFIR
 
 Dokumentasi investigasi forensik digital dan respons insiden (Digital Forensics and Incident Response — DFIR) pada simulasi penanganan insiden ransomware **Annabelle** (ekstensi enkripsi `.ANNABELLE`). Repositori portofolio ini mencatat inisiasi layanan dan pembuatan case di Autopsy Forensic Browser 2.24 pada Kali Linux, pemetaan partisi *disk image* berformat EnCase (`ewf1`), penelusuran artefak sistem file terenkripsi dan *registry hive* pengguna (`NTUSER.DAT`), pelacakan biner eksekusi utama pada direktori `Downloads`, hingga ekstraksi dan verifikasi hash SHA-256 sampel malware secara terisolasi.
 
@@ -79,7 +79,7 @@ Untuk menyelidiki akar penyebab (*root cause*) dan mengamankan sampel biner berb
 
 ## Struktur Direktori
 ```text
-Annabelle-Ransomware-DFIR-Investigation/
+Annabelle-Ransomware-Digital-Forensic-Incident-Response-DFIR/
 ├── README.md
 └── screenshots/
     ├── 01-autopsy-cli-launch.png
