@@ -74,6 +74,8 @@ Untuk menjaga keutuhan barang bukti, disk /dev/sda dikloning secara bit-by-bit d
 - 21-autopsy-e-volume-unencrypted-files.png — Pemeriksaan volume E:/ yang menunjukkan berkas foto WhatsApp tetap utuh tanpa enkripsi .ANNABELLE
 - 22-autopsy-downloads-annabelle-exe.png — Penemuan biner utama Annabelle.exe (16,712,192 bytes, inode 114699-128) dan Annabelle.exe.ANNABELLE pada D:/Users/Cybersecurity/Downloads
 - 23-terminal-mount-extract-annabelle-bin.png — Proses mount partisi NTFS secara read-only dan penyalinan sampel menjadi /home/kali/Desktop/Sampel_Malware/Annabelle.exe.bin
+24-thunar-malware-sample-verified.png — Konfirmasi file hasil ekstraksi Annabelle.exe.bin (15.9 MiB / 16,712,192 bytes) di Thunar File Manager
+
 
 ## Struktur Direktori
 
