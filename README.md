@@ -75,4 +75,33 @@ Untuk menjaga keutuhan barang bukti, disk /dev/sda dikloning secara bit-by-bit d
 - 22-autopsy-downloads-annabelle-exe.png — Penemuan biner utama Annabelle.exe (16,712,192 bytes, inode 114699-128) dan Annabelle.exe.ANNABELLE pada D:/Users/Cybersecurity/Downloads
 - 23-terminal-mount-extract-annabelle-bin.png — Proses mount partisi NTFS secara read-only dan penyalinan sampel menjadi /home/kali/Desktop/Sampel_Malware/Annabelle.exe.bin
 
-Annabelle-Ransomware-Incident-Response-Forensic-DFIR/ ├── README.md └── screenshots/ ├── 01-windows-ransom-note-annabelle.png ├── 02-windows-annabelle-credits-window.png ├── 03-guymager-device-selection-sda.png ├── 04-guymager-acquisition-config.png ├── 05-guymager-acquisition-running.png ├── 06-guymager-finished-verified-ok.png ├── 07-autopsy-cli-launch.png ├── 08-autopsy-browser-home.png ├── 09-autopsy-create-new-case.png ├── 10-autopsy-case-created-confirmation.png ├── 11-autopsy-add-new-host.png ├── 12-autopsy-host-created-confirmation.png ├── 13-autopsy-add-new-image-path.png ├── 14-autopsy-image-partition-details-1.png ├── 15-autopsy-image-partition-details-2.png ├── 16-autopsy-volume-added-confirmation.png ├── 17-autopsy-open-image-select-d.png ├── 18-autopsy-d-root-files-annabelle.png ├── 19-autopsy-documents-encrypted-pdf.png ├── 20-autopsy-documents-encrypted-jpeg.png ├── 21-autopsy-e-volume-unencrypted-files.png ├── 22-autopsy-downloads-annabelle-exe.png ├── 23-terminal-mount-extract-annabelle-bin.png └── 24-thunar-malware-sample-verified.png 
+## Struktur Direktori
+
+```text
+Annabelle-Ransomware-Incident-Response-Forensic-DFIR/
+├── README.md
+└── screenshots/
+    ├── 01-windows-ransom-note-annabelle.png
+    ├── 02-windows-annabelle-credits-window.png
+    ├── 03-guymager-device-selection-sda.png
+    ├── 04-guymager-acquisition-config.png
+    ├── 05-guymager-acquisition-running.png
+    ├── 06-guymager-finished-verified-ok.png
+    ├── 07-autopsy-cli-launch.png
+    ├── 08-autopsy-browser-home.png
+    ├── 09-autopsy-create-new-case.png
+    ├── 10-autopsy-case-created-confirmation.png
+    ├── 11-autopsy-add-new-host.png
+    ├── 12-autopsy-host-created-confirmation.png
+    ├── 13-autopsy-add-new-image-path.png
+    ├── 14-autopsy-image-partition-details-1.png
+    ├── 15-autopsy-image-partition-details-2.png
+    ├── 16-autopsy-volume-added-confirmation.png
+    ├── 17-autopsy-open-image-select-d.png
+    ├── 18-autopsy-d-root-files-annabelle.png
+    ├── 19-autopsy-documents-encrypted-pdf.png
+    ├── 20-autopsy-documents-encrypted-jpeg.png
+    ├── 21-autopsy-e-volume-unencrypted-files.png
+    ├── 22-autopsy-downloads-annabelle-exe.png
+    ├── 23-terminal-mount-extract-annabelle-bin.png
+    └── 24-thunar-malware-sample-verified.png
